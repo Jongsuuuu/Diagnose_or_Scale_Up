@@ -1,4 +1,4 @@
-# Diagnose or Scale Up?
+# <mark>Diagnose or Scale Up?</mark>
 ### 오류 방향을 진단해 그 경계만 고칠 것인가, 모델과 증강을 일괄로 키울 것인가
 
 **cat · dog · not**(cat과 dog가 아닌 나머지 이미지) **3클래스 이미지 분류에서 모델을 개선**하는 두 방법을 같은 조건에서 비교한 실험입니다.
